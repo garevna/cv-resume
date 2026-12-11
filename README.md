@@ -112,4 +112,4 @@ Change a value in `data/profile.json`, not in the documents.
 
 ---
 
-**Last Updated:** <!--p:lastUpdated-->September 2026<!--/p-->
+**Last Updated:** <!--p:lastUpdated-->December 2026<!--/p-->

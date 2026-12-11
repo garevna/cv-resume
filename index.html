@@ -582,7 +582,7 @@
 
             <section>
 <h2>Professional Summary</h2>
-<p>Senior Frontend Developer with <!--p:years-->8+<!--/p--> years building high-performance web applications — and the architecture underneath them. I take frontend estates end to end: at DGtek I was the sole frontend engineer across 14 repositories and ~72,000 lines of Vue, three applications over <!--p:records-->100k+<!--/p--> customer and building records, with the entire data layer behind a Web Worker boundary and monthly revenue, churn and ARPU reporting moved off the server into IndexedDB cursors in the browser. <!--p:packages-->39<!--/p--> published npm packages, several of them shipped to third-party companies — one team’s component became another company’s website. My own products run to another 100,000 lines: Pagewright, a visual editor for multilingual sites on Nuxt 4 that connects to a client&#39;s own API through configuration rather than code, and a coordination platform on a Cloudflare Worker. I also write and teach — an open JavaScript course in three languages, on a rendering platform I built from scratch and release through a build gated by eight command-line checks.</p>
+<p>Senior Frontend Developer with <!--p:years-->8+<!--/p--> years building high-performance web applications — and the architecture underneath them. I take frontend estates end to end: at DGtek I was the sole frontend engineer across 14 repositories and ~72,000 lines of Vue, three applications over <!--p:records-->100k+<!--/p--> customer and building records, with the entire data layer behind a Web Worker boundary and monthly revenue, churn and ARPU reporting moved off the server into IndexedDB cursors in the browser. <!--p:packages-->39<!--/p--> published npm packages, several of them shipped to third-party companies — one team’s component became another company’s website. My own products run to another 140,000 lines: Pagewright, a visual editor for multilingual sites on Nuxt 4 that connects to a client&#39;s own API through configuration rather than code, and a coordination platform on a Cloudflare Worker. I also write and teach — an open JavaScript course in three languages, on a rendering platform I built from scratch and release through a build gated by eight command-line checks.</p>
             </section>
 
             <section>
@@ -770,9 +770,9 @@ backend) storing landing pages as JSON with a publish/hide lifecycle.</p>
 <strong><a href="https://pagewright.pp.ua/site/">the site it built</a></strong> ·
 <a href="https://github.com/garevna/sve-studio">source</a> · <em>commercially licensed, not open source</em></p>
 <p>Pages are assembled from ready-made blocks, edited in place and published without touching
-code. My largest codebase: about 76,000 lines across 638 files — the editor, a second
+code. My largest codebase: about 90,000 lines across 714 files — the editor, a second
 Nuxt application for the published site, two workspace packages, a content API and three
-Cloudflare Workers, with 306 Vue components between them.</p>
+Cloudflare Workers, with 350 Vue components between them.</p>
 <p>• <strong>The published site is a separate application.</strong> None of the editor&#39;s styles, plugins
 or settings can reach it, so a client&#39;s site can be deployed without the editor at all.
 One codebase renders it either way: on the server from the content API for a real site,
@@ -845,19 +845,27 @@ workspaces</span>
 <a href="https://kcc-bible.pp.ua/">kcc-bible.pp.ua</a> · <a href="https://github.com/garevna/bible">source</a></p>
 <p>Started alone in 2023 as a Bible reader and grown into the tool a church runs its
 ministries on. Now developed with an AI coding agent — the practice above comes from here.
-About 42,000 lines across 261 files; my only TypeScript-first
+About 51,000 lines across 288 files; my only TypeScript-first
 codebase, and the one I would show to explain how I work today.</p>
 <ul>
 <li><strong>A serverless back end of its own</strong>: a Cloudflare Worker verifies the caller&#39;s Firebase
-token and decides authorisation itself — roles and ministries in KV, messages, events,
-participants and materials in D1 behind fifteen versioned SQL migrations, a nightly cron,
-a CORS allowlist, the bot token as a Worker secret. 7,100 lines of Worker TypeScript with
-3,200 lines of tests beside it.</li>
+token and decides authorisation itself. Users, roles, ministries, events, messages and
+materials live in D1 behind twenty versioned SQL migrations — the users moved out of KV
+when its free write quota became too small for the church, without losing an account.
+Three cron schedules, a CORS allowlist, the bot token as a Worker secret. 9,100 lines of
+Worker TypeScript with 4,100 lines of tests beside it.</li>
 <li><strong>Permissions designed against lock-out</strong>: reader, publisher, administrator, plus owners
 the admin page cannot modify, and no administrator can change their own role.</li>
 <li><strong>A rota with real operational logic</strong>: recurring events with a different time per
 weekday and single-day overrides, two invitation modes, substitutes who agree in advance
 and step in automatically, escalation to the schedulers when both decline.</li>
+<li><strong>Services and prayer marathons</strong>: a Sunday service has its place, the plan its pastor
+writes and a gathering of every team before it, with each participant reminded the day
+before. A 24-hour prayer marathon has a pastor, helpers and a stream for every hour, an
+open sign-up form that needs no account, and the helpers of each hour sent its phone
+list half an hour ahead to start the group call.</li>
+<li><strong>Nothing reaches the channel unapproved</strong>: posts and pictures go through a pastor&#39;s
+approval first, and the pictures are kept in a private Telegram channel as an archive.</li>
 <li><strong>Two Telegram bots</strong> — one publishing to the church channel, a service bot writing to
 ministers privately with inline buttons whose effect matches acting in the app.</li>
 <li><strong>A rewrite that kept its users</strong>: a migration script mints a Firebase Auth account per
@@ -872,7 +880,7 @@ separate deliberate steps.</li>
                     <span class="tech-tag">Vuetify 3</span>
                     <span class="tech-tag">Vite</span>
                     <span class="tech-tag">PWA</span>
-                    <span class="tech-tag">Cloudflare Workers / D1 / KV /
+                    <span class="tech-tag">Cloudflare Workers / D1 /
 Cron</span>
                     <span class="tech-tag">Firebase Auth</span>
                     <span class="tech-tag">Firestore</span>

@@ -224,15 +224,18 @@ DeepL API
 
 Started in 2023 as a Bible reader with notes, themes and highlighting, and grown into the
 coordination tool a church actually runs on. Built alone, and now developed with an AI
-coding agent — the practice under Core Competencies comes from here. About 25,000 lines
-across the application, the Worker and the tests; my only TypeScript-first codebase, and
+coding agent — the practice under Core Competencies comes from here. About 51,000 lines
+in 288 files across the application, the Worker and the tests; my only TypeScript-first codebase, and
 the one I would show to explain how I work today.
 
 • **A serverless back end of its own.** A Cloudflare Worker verifies the caller's Firebase
-token and decides authorisation itself: roles and ministries in KV, messages, events,
-participants, materials and day overrides in D1 behind five versioned SQL migrations, a
-nightly cron clearing expired rows, a CORS allowlist and the bot token held as a Worker
-secret — 3,600 lines of Worker TypeScript with 1,700 lines of tests beside it.
+token and decides authorisation itself. Users, roles, ministries, messages, events,
+participants, materials and day overrides live in D1 behind twenty versioned SQL
+migrations; the users moved out of KV when its free plan's thousand writes a day became
+too few for the church, under the same keys, so no account was lost. Three cron schedules
+— nightly cleanup, the evening reminders, an hourly one for marathons — a CORS allowlist
+and the bot token held as a Worker secret: 9,100 lines of Worker TypeScript with 4,100
+lines of tests beside it.
 
 • **Permissions designed against lock-out.** Reader, publisher and administrator, plus
 owners the admin page cannot modify — so no administrator can remove everyone's access,
@@ -244,6 +247,22 @@ headcount; recurring events with a different time per weekday and single-day ove
 two invitation modes — the organiser invites, or ministry members apply; substitutes who
 agree in advance and step in automatically, with escalation to the schedulers when both
 decline; methodical materials attached per role.
+
+• **Services of the church.** The same Sunday or Saturday service runs in several places,
+at different times, on different plans. Each has the plan its pastor writes — usual, or
+for one date — seen by everyone taking part, the teams of the ministries attached to it,
+and a gathering for prayer before it; every participant is reminded of the gathering the
+day before.
+
+• **Prayer marathons.** Twenty-four hours, a leading pastor, helpers and a stream for every
+hour. Anyone signs up through an open form that needs no account (name, phone, the hours
+they can pray); the helpers of each hour get its phone list half an hour before, to start
+the group call the older members only have to answer, and the link of the pastor's stream
+goes to the church channel when it starts. Phones are deleted four days after the end.
+
+• **Nothing reaches the channel unapproved.** Posts and pictures are asked of the
+ministers as tasks, approved by a pastor and published from a queue; pictures are kept in
+a private Telegram channel and browsed as an archive by date.
 
 • **Two Telegram bots.** One publishes a theme to the church channel; a service bot writes
 to ministers privately with inline *Confirm* / *Can't* buttons whose effect is identical
@@ -257,12 +276,12 @@ their passwords and the move stays reversible until it is confirmed.
 
 • **Deployed twice, on purpose.** Every push to `main` publishes independently to GitHub
 Pages and to Cloudflare Pages on a custom domain; if the domain goes, the application does
-not. `vue-tsc`, ESLint, Vitest and 2,400 lines of Playwright end-to-end tests all run
+not. `vue-tsc`, ESLint, Vitest and 4,700 lines of Playwright end-to-end tests all run
 before either deploy, and the ministers have written instructions of their own in
 `docs/`.
 
 **Technology stack**: Vue 3 (Composition API), TypeScript, Pinia, Vuetify 3, Vite, PWA,
-Cloudflare Workers, D1, KV, Cron Triggers, Firebase Auth, Firestore, Telegram Bot API,
+Cloudflare Workers, D1, Cron Triggers, Firebase Auth, Firestore, Telegram Bot API,
 MapLibre GL, Nominatim, Playwright, Vitest, pnpm workspaces, GitHub Actions
 
 ---

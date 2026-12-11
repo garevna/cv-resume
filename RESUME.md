@@ -13,7 +13,7 @@
 
 ## Professional Summary
 
-Senior Frontend Developer with <!--p:years-->8+<!--/p--> years building high-performance web applications — and the architecture underneath them. I take frontend estates end to end: at DGtek I was the sole frontend engineer across 14 repositories and ~72,000 lines of Vue, three applications over <!--p:records-->100k+<!--/p--> customer and building records, with the entire data layer behind a Web Worker boundary and monthly revenue, churn and ARPU reporting moved off the server into IndexedDB cursors in the browser. <!--p:packages-->39<!--/p--> published npm packages, several of them shipped to third-party companies — one team’s component became another company’s website. My own products run to another 100,000 lines: Pagewright, a visual editor for multilingual sites on Nuxt 4 that connects to a client's own API through configuration rather than code, and a coordination platform on a Cloudflare Worker. I also write and teach — an open JavaScript course in three languages, on a rendering platform I built from scratch and release through a build gated by eight command-line checks.
+Senior Frontend Developer with <!--p:years-->8+<!--/p--> years building high-performance web applications — and the architecture underneath them. I take frontend estates end to end: at DGtek I was the sole frontend engineer across 14 repositories and ~72,000 lines of Vue, three applications over <!--p:records-->100k+<!--/p--> customer and building records, with the entire data layer behind a Web Worker boundary and monthly revenue, churn and ARPU reporting moved off the server into IndexedDB cursors in the browser. <!--p:packages-->39<!--/p--> published npm packages, several of them shipped to third-party companies — one team’s component became another company’s website. My own products run to another 140,000 lines: Pagewright, a visual editor for multilingual sites on Nuxt 4 that connects to a client's own API through configuration rather than code, and a coordination platform on a Cloudflare Worker. I also write and teach — an open JavaScript course in three languages, on a rendering platform I built from scratch and release through a build gated by eight command-line checks.
 
 ---
 
@@ -154,9 +154,9 @@ backend) storing landing pages as JSON with a publish/hide lifecycle.
 [source](https://github.com/garevna/sve-studio) · *commercially licensed, not open source*
 
 Pages are assembled from ready-made blocks, edited in place and published without touching
-code. My largest codebase: about 76,000 lines across 638 files — the editor, a second
+code. My largest codebase: about 90,000 lines across 714 files — the editor, a second
 Nuxt application for the published site, two workspace packages, a content API and three
-Cloudflare Workers, with 306 Vue components between them.
+Cloudflare Workers, with 350 Vue components between them.
 
 • **The published site is a separate application.** None of the editor's styles, plugins
 or settings can reach it, so a client's site can be deployed without the editor at all.
@@ -226,26 +226,34 @@ workspaces, Node 24
 
 Started alone in 2023 as a Bible reader and grown into the tool a church runs its
 ministries on. Now developed with an AI coding agent — the practice above comes from here.
-About 42,000 lines across 261 files; my only TypeScript-first
+About 51,000 lines across 288 files; my only TypeScript-first
 codebase, and the one I would show to explain how I work today.
 
 - **A serverless back end of its own**: a Cloudflare Worker verifies the caller's Firebase
-  token and decides authorisation itself — roles and ministries in KV, messages, events,
-  participants and materials in D1 behind fifteen versioned SQL migrations, a nightly cron,
-  a CORS allowlist, the bot token as a Worker secret. 7,100 lines of Worker TypeScript with
-  3,200 lines of tests beside it.
+  token and decides authorisation itself. Users, roles, ministries, events, messages and
+  materials live in D1 behind twenty versioned SQL migrations — the users moved out of KV
+  when its free write quota became too small for the church, without losing an account.
+  Three cron schedules, a CORS allowlist, the bot token as a Worker secret. 9,100 lines of
+  Worker TypeScript with 4,100 lines of tests beside it.
 - **Permissions designed against lock-out**: reader, publisher, administrator, plus owners
   the admin page cannot modify, and no administrator can change their own role.
 - **A rota with real operational logic**: recurring events with a different time per
   weekday and single-day overrides, two invitation modes, substitutes who agree in advance
   and step in automatically, escalation to the schedulers when both decline.
+- **Services and prayer marathons**: a Sunday service has its place, the plan its pastor
+  writes and a gathering of every team before it, with each participant reminded the day
+  before. A 24-hour prayer marathon has a pastor, helpers and a stream for every hour, an
+  open sign-up form that needs no account, and the helpers of each hour sent its phone
+  list half an hour ahead to start the group call.
+- **Nothing reaches the channel unapproved**: posts and pictures go through a pastor's
+  approval first, and the pictures are kept in a private Telegram channel as an archive.
 - **Two Telegram bots** — one publishing to the church channel, a service bot writing to
   ministers privately with inline buttons whose effect matches acting in the app.
 - **A rewrite that kept its users**: a migration script mints a Firebase Auth account per
   legacy login, dry run by default, with `--check`, `--undo` and `--delete-legacy` as
   separate deliberate steps.
 
-**Stack:** Vue 3, TypeScript, Pinia, Vuetify 3, Vite, PWA, Cloudflare Workers / D1 / KV /
+**Stack:** Vue 3, TypeScript, Pinia, Vuetify 3, Vite, PWA, Cloudflare Workers / D1 /
 Cron, Firebase Auth, Firestore, Telegram Bot API, MapLibre GL, Playwright, Vitest, pnpm
 
 ---
