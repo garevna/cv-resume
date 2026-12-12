@@ -110,7 +110,7 @@ Vue 2/3 (Composition API) | Nuxt 2/4 | TypeScript | Pinia/Vuex | Vuetify | Web W
 
 ## 🔧 Maintaining This Repo
 
-Values that appear in more than one document — salary, contacts, years of
+Values that appear in more than one document — contacts, years of
 experience, employment periods — live in [`data/profile.json`](./data/profile.json)
 and are wrapped in the documents by invisible markers.
 

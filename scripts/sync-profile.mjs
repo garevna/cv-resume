@@ -5,7 +5,7 @@
  * Every value lives in data/profile.json. In the documents, each place that
  * shows one is wrapped in a marker:
  *
- *   <!--p:salary.en-->$3,500+/month<!--/p-->
+ *   <!--p:years-->8+<!--/p-->
  *
  * The comments are invisible on GitHub and in the browser. Running this script
  * rewrites whatever sits between the markers, so a value is changed in one
@@ -30,10 +30,6 @@ const MARKER = /<!--p:([a-zA-Z0-9_.]+)-->([\s\S]*?)<!--\/p-->/g
 
 /** Values the documents may reference, keyed exactly as in the markers. */
 function buildValues (profile) {
-  const { salary } = profile
-  const symbol = salary.currency === 'USD' ? '$' : salary.currency + ' '
-  const grouped = (sep) => String(salary.amount).replace(/\B(?=(\d{3})+(?!\d))/g, sep)
-
   const roles = {}
   for (const [key, period] of Object.entries(profile.roles || {})) {
     roles[`role.${key}.en`] = period.en
@@ -50,10 +46,8 @@ function buildValues (profile) {
     'location.ua': profile.location.ua,
     'timezone': profile.timezone,
 
-    // Not a figure. A published number can only be a ceiling — no client
-    // offers above what the candidate already asked for in writing — and the
-    // old $3,500 sat below the floor for this profile. The amount stays in
-    // profile.json to quote from; the documents say how it is decided.
+    // Not a figure, and none is kept in this repository: it is public, and the
+    // rate is quoted per engagement.
     'salary.en': 'Depends on scope and engagement — happy to discuss',
     'salary.ua': 'Залежить від обсягу та формату — готова обговорити',
 
