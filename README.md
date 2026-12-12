@@ -9,6 +9,7 @@
 - **[PROJECTS.md](./PROJECTS.md)** — the full project catalogue behind it
 - **[CV_UA.md](./CV_UA.md)** — Ukrainian version
 - **[Interactive web version](https://garevna.github.io/cv-resume/index.html)**
+- **[Academic publications](https://garevna.github.io/cv-resume/publications/)** — 72 works, 1989–2015
 
 ## 🎨 Developer Philosophy
 
@@ -35,15 +36,17 @@
 
 Senior Frontend Developer with <!--p:years-->8+<!--/p--> years of experience building high-performance web applications. Specialized in:
 
-- **Vue 3** with TypeScript, Pinia, Composition API
+- **Vue 3 and Nuxt 4** with TypeScript, Pinia, Composition API
 - **Performance optimization:** Web Workers, IndexedDB, bundle optimization
 - **Real-time systems:** WebSocket synchronization, live updates
-- **Complex architectures:** multi-step workflows, dynamic theming, state management
+- **Complex architectures:** white-label cores, multi-step workflows, dynamic theming
+- **Serverless back ends:** Cloudflare Workers with D1, KV and scheduled jobs, SQL migrations, roles enforced on the server
+- **AI-assisted engineering:** an AI coding agent writes a substantial share of the code, and every change is tested in a real browser
 - **Mentoring & leadership:** <!--p:yearsMentoring-->10+<!--/p--> years teaching junior developers
 
 ## 💰 Key Stats
 
-- <!--p:years-->8+<!--/p--> years senior frontend development
+- <!--p:years-->8+<!--/p--> years building web applications
 - <!--p:records-->100k+<!--/p--> records database experience
 - 8+ complete projects from architecture to deployment
 - <!--p:yearsMentoring-->10+<!--/p--> years mentoring junior developers
@@ -51,6 +54,24 @@ Senior Frontend Developer with <!--p:years-->8+<!--/p--> years of experience bui
 - Remote-only specialist
 
 ## 💼 Recent Work
+
+**Pagewright** — a visual editor for multilingual websites *(my own product)*
+
+Pages are assembled from ready-made blocks, edited in place and published without touching code. About 90,000 lines across 714 files: the editor, a separate Nuxt 4 application for the published site, a content API and three Cloudflare Workers. A client's own API is connected by configuration rather than code, and the server enforces roles per path.
+
+→ **[Live demo](https://pagewright.pp.ua/)** · **[the site it built](https://pagewright.pp.ua/site/)** · [source](https://github.com/garevna/sve-studio)
+
+**Bible** — the platform a church runs its ministries on *(my own project)*
+
+Started in 2023 as a Bible reader. Now about 51,000 lines across 288 files: duty rotas with substitutes, church services, prayer marathons, posts approved by a pastor before they are published, and two Telegram bots. Vue 3 and TypeScript in front, a Cloudflare Worker with D1 behind twenty SQL migrations at the back, Playwright and Vitest around both.
+
+→ **[kcc-bible.pp.ua](https://kcc-bible.pp.ua/)** · [source](https://github.com/garevna/bible)
+
+**Client-Side JS** — an open JavaScript course
+
+164 lessons in Ukrainian, Russian and English, on a rendering platform I wrote without a framework: native custom elements, a service worker for offline reading, and code-repair exercises that run the reader's code in a sandbox.
+
+→ **[garevna.github.io/js-lessons](https://garevna.github.io/js-lessons/)**
 
 **VD Express Platform** — white-label booking core *(in development)*
 
@@ -78,7 +99,7 @@ A Nuxt 2 public site, statically generated and composed from **10 npm packages I
 
 ## 🛠️ Tech Stack
 
-Vue 2/3 (Composition API) | Nuxt 2 | TypeScript | Pinia/Vuex | Web Workers | IndexedDB | Firebase Auth | REST API | Node.js/Express | Google Maps | Webpack/Vite | <!--p:packages-->39<!--/p--> NPM packages
+Vue 2/3 (Composition API) | Nuxt 2/4 | TypeScript | Pinia/Vuex | Vuetify | Web Workers | IndexedDB | WebSocket | Cloudflare Workers (D1, KV) | Firebase Auth | Telegram Bot API | REST API | Node.js/Express | Google Maps | MapLibre GL | Vite/Webpack | Vitest | Playwright | Cypress | <!--p:packages-->39<!--/p--> NPM packages
 
 ## 🌐 Current Status
 
