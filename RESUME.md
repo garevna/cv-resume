@@ -29,7 +29,7 @@ Web Workers • IndexedDB (with advanced indexing) • REST API • WebSockets �
 Git • GitHub Actions • GitLab CI • pnpm workspaces • Cloudflare Workers / D1 / KV • Cloudflare Pages • Firebase Auth • Firestore • Telegram Bot API • vite-ssg • Directus
 
 **Backend:**  
-Node.js • Express • Cloudflare Workers (D1, KV, Cron Triggers) • SQL migrations • REST API design • Token verification and RBAC
+Node.js • Express • Cloudflare Workers (D1, KV, Cron Triggers) • SQL migrations • REST API design • Postman • Swagger • Token verification and RBAC
 
 **Design & Testing:**  
 Figma • SEO • Accessibility (a11y) • E2E Testing (Cypress, Playwright) • Unit Testing (Vitest) • Type checking (vue-tsc)

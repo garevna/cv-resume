@@ -99,7 +99,7 @@ A Nuxt 2 public site, statically generated and composed from **10 npm packages I
 
 ## 🛠️ Tech Stack
 
-Vue 2/3 (Composition API) | Nuxt 2/4 | TypeScript | Pinia/Vuex | Vuetify | Web Workers | IndexedDB | WebSocket | Cloudflare Workers (D1, KV) | Firebase Auth | Telegram Bot API | REST API | Node.js/Express | Google Maps | MapLibre GL | Vite/Webpack | Vitest | Playwright | Cypress | <!--p:packages-->39<!--/p--> NPM packages
+Vue 2/3 (Composition API) | Nuxt 2/4 | TypeScript | Pinia/Vuex | Vuetify | Web Workers | IndexedDB | WebSocket | Cloudflare Workers (D1, KV) | Firebase Auth | Telegram Bot API | REST API | Postman | Swagger | Node.js/Express | Google Maps | MapLibre GL | Vite/Webpack | Vitest | Playwright | Cypress | <!--p:packages-->39<!--/p--> NPM packages
 
 ## 🌐 Current Status
 

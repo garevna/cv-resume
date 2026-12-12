@@ -26,7 +26,7 @@ Vue 2/3 (Composition API, `<script setup>`) • Nuxt 2/4 • TypeScript • Vuet
 Web Workers • IndexedDB (з системою індексів) • Service Workers / PWA • REST API • WebSockets • Real-time синхронізація • Geolocation API (Google Maps, MapLibre GL, Geoscape)
 
 **Backend:**  
-Node.js • Express • Cloudflare Workers (D1, KV, Cron Triggers) • SQL-міграції • Firebase Auth • Firestore • Telegram Bot API • проєктування REST API • перевірка токенів і рольовий доступ
+Node.js • Express • Cloudflare Workers (D1, KV, Cron Triggers) • SQL-міграції • Firebase Auth • Firestore • Telegram Bot API • проєктування REST API • Postman • Swagger • перевірка токенів і рольовий доступ
 
 **DevOps & Tools:**  
 Git • GitHub Actions • GitLab CI • pnpm workspaces • Cloudflare Pages • Webpack • vite-ssg • Directus
