@@ -65,3 +65,9 @@ ul.pubs .links { font: 14px/1.5 system-ui, sans-serif; margin-top: 4px; display:
 ul.pubs .kind { font: 12px/1.5 system-ui, sans-serif; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
 footer { margin-top: 40px; font: 14px/1.5 system-ui, sans-serif; }
 footer a { text-decoration: none; }
+
+/* a chart taken from the PDF, and a formula on its own line */
+figure.image { margin: 24px 0; }
+figure.image img { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto 12px; padding: 8px; background: #fff; border-radius: 8px; }
+figure.image figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); }
+article p.formula { text-indent: 0; padding-left: 32px; font-size: 20px; }
