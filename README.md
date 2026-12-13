@@ -9,7 +9,7 @@
 - **[PROJECTS.md](./PROJECTS.md)** — the full project catalogue behind it
 - **[CV_UA.md](./CV_UA.md)** — Ukrainian version
 - **[Interactive web version](https://garevna.github.io/cv-resume/index.html)**
-- **[Academic publications](https://garevna.github.io/cv-resume/publications/)** — 72 works, 1989–2015
+- **[Academic publications](https://garevna.github.io/cv-resume/publications/)** — 72 works in economics and management
 
 ## 🎨 Developer Philosophy
 
@@ -42,14 +42,14 @@ Senior Frontend Developer with <!--p:years-->8+<!--/p--> years of experience bui
 - **Complex architectures:** white-label cores, multi-step workflows, dynamic theming
 - **Serverless back ends:** Cloudflare Workers with D1, KV and scheduled jobs, SQL migrations, roles enforced on the server
 - **AI-assisted engineering:** an AI coding agent writes a substantial share of the code, and every change is tested in a real browser
-- **Mentoring & leadership:** <!--p:yearsMentoring-->10+<!--/p--> years teaching junior developers
+- **Teaching & mentoring:** <!--p:yearsMentoring-->10+<!--/p--> years in IT schools, front-end since 2017
 
 ## 💰 Key Stats
 
 - <!--p:years-->8+<!--/p--> years building web applications
 - <!--p:records-->100k+<!--/p--> records database experience
 - 8+ complete projects from architecture to deployment
-- <!--p:yearsMentoring-->10+<!--/p--> years mentoring junior developers
+- <!--p:yearsMentoring-->10+<!--/p--> years teaching in IT schools
 - <!--p:packages-->39<!--/p--> NPM packages published
 - Remote-only specialist
 

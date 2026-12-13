@@ -267,11 +267,11 @@ An interactive visual editor for creating and editing website content in real ti
 
 ### **Author & Platform Engineer** — developer education
 
-**Independent** | 2015–Present
+**Independent** | 2017–Present
 
 *Remote*
 
-Teaching developers since 2015, with the courseware public and deployed from 2017 onwards rather than kept in a drive: [garevna.github.io](https://github.com/garevna/garevna.github.io) (2017), [vue-course](https://github.com/garevna/vue-course.github.io) (2018), [js-simulator](https://github.com/garevna/js-simulator) (2018), [js-course](https://github.com/garevna/js-course) (2019) and Client-Side JS today. This is where the mentoring line below comes from — the same material, taught and rewritten across ten years of students.
+Teaching in IT schools since 2015 and front-end since 2017, with the front-end courseware public and deployed from the first year rather than kept in a drive: [garevna.github.io](https://github.com/garevna/garevna.github.io) (2017), [vue-course](https://github.com/garevna/vue-course.github.io) (2018), [js-simulator](https://github.com/garevna/js-simulator) (2018), [js-course](https://github.com/garevna/js-course) (2019) and Client-Side JS today. This is where the teaching line in the resume comes from — the same material, taught and rewritten with every new group of students.
 
 [**Client-Side JS**](https://garevna.github.io/js-lessons/) — a JavaScript course and the platform that renders it
 

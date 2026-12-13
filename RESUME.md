@@ -329,8 +329,8 @@ for search engines and AI crawlers.
 
 ### Mentoring & Communication
 
-- <!--p:yearsMentoring-->10+<!--/p--> years mentoring junior developers, with the
-  courseware public since 2017
+- <!--p:yearsMentoring-->10+<!--/p--> years teaching in IT schools, front-end since
+  2017, with the courseware public from the start
 - Onboarding students to commercial projects
 - Direct stakeholder communication with C-level executives
 - Technical documentation and code reviews — including documentation written for the
