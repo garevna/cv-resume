@@ -55,11 +55,11 @@ Senior Frontend Developer with <!--p:years-->8+<!--/p--> years of experience bui
 
 ## 💼 Recent Work
 
-**Pagewright** — a visual editor for multilingual websites *(my own product)*
+**Pagewright** — a shipyard for multilingual websites *(my own product)*
 
-Pages are assembled from ready-made blocks, edited in place and published without touching code. About 90,000 lines across 714 files: the editor, a separate Nuxt 4 application for the published site, a content API and three Cloudflare Workers. A client's own API is connected by configuration rather than code, and the server enforces roles per path.
+Websites are built here the way ships are: from ready-made blocks, on the page itself, without touching code. Then they leave the yard: the ship that sails is an application of its own, not a page living inside somebody's tool. About 90,000 lines across 714 files: the Pageyard, the ship (a separate Nuxt 4 application), a content API and three Cloudflare Workers. A client's own API is moored by configuration rather than code, and the server enforces roles per path.
 
-→ **[Live demo](https://pagewright.pp.ua/)** · **[the site it built](https://pagewright.pp.ua/site/)** · [source](https://github.com/garevna/sve-studio)
+→ **[pagewright.pp.ua](https://pagewright.pp.ua/)** · **[the Pageyard, live](https://dock.pagewright.pp.ua/)** · **[a ship it built](https://demo.pagewright.pp.ua/)** · [at full length](./PROJECTS.md#pagewright) · [source](https://github.com/garevna/sve-studio)
 
 **Bible** — the platform a church runs its ministries on *(my own project)*
 

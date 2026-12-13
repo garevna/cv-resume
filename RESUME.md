@@ -13,7 +13,7 @@
 
 ## Professional Summary
 
-Senior Frontend Developer with <!--p:years-->8+<!--/p--> years building high-performance web applications — and the architecture underneath them. I take frontend estates end to end: at DGtek I was the sole frontend engineer across 14 repositories and ~72,000 lines of Vue, three applications over <!--p:records-->100k+<!--/p--> customer and building records, with the entire data layer behind a Web Worker boundary and monthly revenue, churn and ARPU reporting moved off the server into IndexedDB cursors in the browser. <!--p:packages-->39<!--/p--> published npm packages, several of them shipped to third-party companies — one team’s component became another company’s website. My own products run to another 140,000 lines: Pagewright, a visual editor for multilingual sites on Nuxt 4 that connects to a client's own API through configuration rather than code, and a coordination platform on a Cloudflare Worker. I also write and teach — an open JavaScript course in three languages, on a rendering platform I built from scratch and release through a build gated by eight command-line checks.
+Senior Frontend Developer with <!--p:years-->8+<!--/p--> years building high-performance web applications — and the architecture underneath them. I take frontend estates end to end: at DGtek I was the sole frontend engineer across 14 repositories and ~72,000 lines of Vue, three applications over <!--p:records-->100k+<!--/p--> customer and building records, with the entire data layer behind a Web Worker boundary and monthly revenue, churn and ARPU reporting moved off the server into IndexedDB cursors in the browser. <!--p:packages-->39<!--/p--> published npm packages, several of them shipped to third-party companies — one team’s component became another company’s website. My own products run to another 140,000 lines: Pagewright, a shipyard for multilingual sites on Nuxt 4 — built on the page from ready-made blocks, sent out as applications of their own, moored to a client's own API through configuration rather than code — and a coordination platform on a Cloudflare Worker. I also write and teach — an open JavaScript course in three languages, on a rendering platform I built from scratch and release through a build gated by eight command-line checks.
 
 ---
 
@@ -148,18 +148,21 @@ backend) storing landing pages as JSON with a publish/hide lifecycle.
 
 ### **Full-Stack Developer** — Pagewright
 
-**A visual editor for multilingual websites** | 2026 ·
-**[live demo — the editor](https://pagewright.pp.ua/)** ·
-**[the site it built](https://pagewright.pp.ua/site/)** ·
+**A shipyard for multilingual websites** | 2026 · **[pagewright.pp.ua](https://pagewright.pp.ua/)** ·
+**[the Pageyard, live](https://dock.pagewright.pp.ua/)** ·
+**[a ship it built](https://demo.pagewright.pp.ua/)** ·
 [source](https://github.com/garevna/sve-studio) · *commercially licensed, not open source*
 
-Pages are assembled from ready-made blocks, edited in place and published without touching
-code. My largest codebase: about 90,000 lines across 714 files — the editor, a second
-Nuxt application for the published site, two workspace packages, a content API and three
-Cloudflare Workers, with 350 Vue components between them.
+Websites are built here the way ships are: from ready-made blocks, by hand, on the page
+itself, without touching code. Then they leave the yard. The ship that sails is an
+application of its own, with its own domain and data. That is what sets it apart from site
+builders and CMSs, where the site goes on living inside the tool. My largest codebase:
+about 90,000 lines across 714 files — the Pageyard, where the work is done; the ship, a
+second Nuxt application; two workspace packages, a content API and three Cloudflare
+Workers, with 350 Vue components between them.
 
-• **The published site is a separate application.** None of the editor's styles, plugins
-or settings can reach it, so a client's site can be deployed without the editor at all.
+• **The ship is a separate application.** None of the yard's styles, plugins or settings
+can reach it, so a client's site can be deployed with no Pageyard anywhere near it.
 One codebase renders it either way: on the server from the content API for a real site,
 and in the browser from the visitor's own IndexedDB for the demo — unsaved changes
 included, so a whole site can be built with nothing stored on a server. The same build
@@ -175,10 +178,10 @@ small-business enquiries go unanswered.
 
 • **A client's own API, connected by configuration rather than code.** Forms on the site
 know only their own field keys; where each value goes — address, parameter name, format —
-is a setting, read by one workspace package the site and the editor share. Four kinds of
+is a setting, read by one workspace package the ship and the Pageyard share. Four kinds of
 request cover what a form needs: the options for a field, the nights a calendar may offer,
 the handoff into the client's own booking or basket (by link, or by a session their API
-opens first), and a popup's answer. A new client changes settings, not code. The editor
+opens first), and a popup's answer. A new client changes settings, not code. The Pageyard
 has a section for it, where each request is edited under its own row, what will be sent is
 shown before it is sent, and a check runs against the real API.
 
@@ -190,15 +193,15 @@ the visitor over to the chain's own booking page, and the booking is in that cha
 seconds later. A real system takes its place by changing a base address and some parameter
 names.
 
-• **Editing where the thing is.** Every block looks exactly as it does on the site and
-opens for editing on a click. New blocks are chosen from live previews rendered in the
+• **The work is done on the page itself.** Every block looks exactly as it does on the site
+and opens on a click. New blocks are chosen from live previews rendered in the
 site's own colours and fonts, and land where the "+" was pressed. The whole page is also a
 list — drag to reorder, hide, jump to a block.
 
 • **The site's look is data, not code.** Palette, UI kit, fonts, header and footer layouts
 and the site's own stylesheets are all editable, with CSS edited in the browser through
-CodeMirror. The editor has colour schemes of its own, so it never disappears into the site
-it is editing.
+CodeMirror. The Pageyard has colour schemes of its own, so it never blends into the ship
+being built.
 
 • **Roles the server enforces, not only the interface.** A content manager gets pages,
 menu, footer, banner and company data — not the palette, the stylesheets or the technical

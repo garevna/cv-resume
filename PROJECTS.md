@@ -8,6 +8,104 @@ read when someone wants the detail.
 
 ---
 
+## Key Product
+
+### Pagewright
+
+**A shipyard for multilingual websites** | 2026 · **[pagewright.pp.ua](https://pagewright.pp.ua/)** ·
+**[the Pageyard, live](https://dock.pagewright.pp.ua/)** ·
+**[a ship it built](https://demo.pagewright.pp.ua/)** ·
+[source](https://github.com/garevna/sve-studio) · *commercially licensed, not open source*
+
+Websites are built here the way ships are: from ready-made blocks, by hand, on the page
+itself, without touching code. Then they leave the yard. The ship that sails is an
+application of its own, with its own domain and its own data, and it can be served to
+visitors with the yard nowhere near it.
+
+That is what sets Pagewright apart from site builders and CMSs, where the site goes on
+living inside the tool, under the tool's limits. Here the tool stays ashore.
+
+Four words run through the product, its interface and its code:
+
+| | |
+|---|---|
+| **Pageyard** | where a site is built and kept in shape: click a block and change it right on the page |
+| **Ship** | the site or web application itself, a separate Nuxt application |
+| **Mooring** | a connection to the client's own systems, described by settings |
+| **Helm** | steering from a messenger: visitors' messages arrive in Telegram and are answered there |
+
+I built all of it alone. My largest codebase: about 90,000 lines across 714
+files — the Pageyard, the ship, two workspace packages, a content API and three Cloudflare
+Workers, with 350 Vue components between them.
+
+• **The ship is a separate application.** None of the yard's styles, plugins or settings can
+reach it. One codebase renders it either way: on the server from the content API for a real
+site, so a crawler receives a finished page in each language, and in the browser from the
+visitor's own IndexedDB for the demo — unsaved changes included, so a whole site can be
+built with nothing stored on a server.
+
+• **One build, any harbour.** The same build runs on Cloudflare Workers over KV and R2, or on
+any Node host over a single folder: the deployment chooses its storage when it starts, not
+when it is built.
+
+• **A mooring for the client's own system.** Forms on the site know only their own field
+keys; where each value goes — address, parameter name, format — is a setting, read by one
+workspace package the ship and the Pageyard share. Four kinds of request cover what a form
+needs: the options for a field, the dates a calendar may offer, the handoff into the client's
+own booking or basket, and a popup's answer. The handoff is either a link that carries the
+values, or a session the client's API opens first, so that a price or a long basket never
+travels in an address a visitor could alter. A new client changes settings, not code, and a
+check in the Pageyard runs the request against the real API.
+
+• **Demonstrated against a client that behaves like a real one.** A made-up hotel chain lives
+outside the site as its own service: a Cloudflare Worker with a D1 database, its own page for
+taking requests and a live admin panel. The demo asks it for cities and free nights, shows
+room types priced for the dates and guests chosen, hands the visitor over to the chain's own
+booking page, and the booking is in that chain's admin seconds later. A real system takes its
+place by changing a base address and some parameter names.
+
+• **The helm is in Telegram.** Firebase Auth and Firestore give each visitor an account and a
+message thread. A Cloudflare Worker posts each message into a private Telegram channel; a
+reply there is written back to the thread, and the visitor sees it on the site. The security
+rules check a message field by field — who wrote it, which fields it has, how long they are —
+and let a visitor read only their own. The owner never opens an admin panel, which is the
+point: that is where small-business enquiries go unanswered.
+
+• **An AI assistant that cannot run up a bill.** A Cloudflare Worker in front of Workers AI
+translates pages, rewrites copy, and drafts search descriptions, image captions and replies.
+It offers six fixed tasks and no free prompt, so an address on a public site never becomes
+somebody's free language model. It stops at daily ceilings, for the site and for each visitor,
+before the provider would start charging. It is reached through a binding, so there is no key
+to leak, and each client gets a copy on an account of their own.
+
+• **The work is done on the page itself.** Every block looks exactly as it does on the site and
+opens on a click. New blocks are chosen from live previews in the site's own colours and fonts,
+and land where the "+" was pressed. The whole page is also a list: drag to reorder, hide, jump
+to a block. On a phone the tools move to a bottom dock.
+
+• **The site's look is data, not code.** Palette, UI kit, fonts, header and footer layouts and
+the site's own stylesheets can all be changed, with CSS written in the browser through
+CodeMirror. The Pageyard has colour schemes of its own, so it never blends into the ship being
+built.
+
+• **Roles the server enforces, not only the interface.** A content manager gets pages, menu,
+footer, banner and company data — not the palette, the stylesheets or the technical settings —
+and the lists that hide those buttons are the same ones that refuse the writes behind them: the
+caller's Firebase token decides, per path. Owners are a setting of the deployment rather than a
+row in a table, so handing a client's own person the supervisor role cannot leave me unable to
+put things right. Everyone else appears in a Users section after their first sign-in, able to
+look and to save nothing until given a role.
+
+• **Multilingual throughout** — every text, page name and menu entry in each language, with the
+menu following a page when it is renamed. The demo ships in Ukrainian, English and German.
+
+**Technology stack**: Nuxt 4, Vue 3, TypeScript, Vuetify 3, Pinia, vue-i18n, CodeMirror,
+Sortable.js, IndexedDB (idb-keyval), h3 and unstorage on the server, Service Worker, Firebase
+Auth, Firestore (security rules), Cloudflare Workers (KV, R2, D1), Workers AI, Telegram Bot API,
+pnpm workspaces, Node 24
+
+---
+
 ## Professional Experience
 
 ### **Senior Frontend Developer**  
