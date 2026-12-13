@@ -338,6 +338,18 @@ for search engines and AI crawlers.
 
 ## Education
 
+**PhD in Economics** (Candidate of Sciences), Associate Professor  
+The thesis measured how effective managers are, using mathematical models I built for it.
+Beside the research I consulted and trained the senior management of large companies in
+Luhansk, and assessed their work with the same models.
+
+University teaching: higher and applied mathematics at Luhansk National Agrarian University
+(2015–2019); before that, macroeconomics at Volodymyr Dahl East Ukrainian National University.
+
+[72 academic publications](https://garevna.github.io/cv-resume/publications/), among them
+three monographs and eight textbooks. The largest, *Macroeconomic Models in the Real
+Economy*, co-authored, runs to 584 pages.
+
 **Kharkiv National University named after V.N. Karazin**  
 Higher Education (Mathematician)
 
