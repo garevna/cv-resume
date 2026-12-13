@@ -71,3 +71,9 @@ figure.image { margin: 24px 0; }
 figure.image img { display: block; width: 100%; max-width: 520px; height: auto; margin: 0 auto 12px; padding: 8px; background: #fff; border-radius: 8px; }
 figure.image figcaption { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); }
 article p.formula { text-indent: 0; padding-left: 32px; font-size: 20px; }
+
+/* a work reached by its own address, and the chapters of a book */
+ul.pubs li:target { background: var(--soft); box-shadow: -12px 0 0 var(--soft), 12px 0 0 var(--soft); border-radius: 8px; scroll-margin-top: 24px; }
+ul.chapters { list-style: none; margin: 0; padding: 0; }
+ul.chapters li { padding: 8px 0; border-top: 1px solid var(--line); }
+ul.chapters .page { font: 14px/1.5 system-ui, sans-serif; color: var(--muted); white-space: nowrap; margin-left: 8px; }
