@@ -126,7 +126,7 @@ Figma • SEO • Доступність (a11y) • Технічне письм�
 
 ---
 
-### **Full-Stack Developer** — Портал церкви
+### **Full-Stack Developer** — Платформа для церкви
 
 **Чергування, богослужіння, молитовні марафони, публікації** | 2023 – дотепер · [kcc-bible.pp.ua](https://kcc-bible.pp.ua/) · [вихідний код](https://github.com/garevna/bible)
 

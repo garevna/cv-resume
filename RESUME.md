@@ -222,7 +222,7 @@ workspaces, Node 24
 
 ---
 
-### **Full-Stack Developer** — Church Portal
+### **Full-Stack Developer** — Church Management Platform
 
 **Duty rotas, services, prayer marathons, publishing** | 2023–Present ·
 [kcc-bible.pp.ua](https://kcc-bible.pp.ua/) · [source](https://github.com/garevna/bible)
