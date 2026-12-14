@@ -17,6 +17,7 @@ that `index.html` links and `RESUME-eng.pdf` carries inline.
 | | weights | subsets |
 |---|---|---|
 | Montserrat | 400, 500, 600, 700, 400 italic | latin, latin-ext |
+| Montserrat | 400, 600, 700, 400 italic | cyrillic (linked only by `publications/style.css`) |
 | Roboto Mono | 400 | latin, latin-ext |
 
 **Static cuts, one file per weight — not the variable font.** Chrome cannot
