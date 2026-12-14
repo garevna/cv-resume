@@ -9,7 +9,7 @@
 - **[PROJECTS.md](./PROJECTS.md)** — the full project catalogue behind it
 - **[CV_UA.md](./CV_UA.md)** — Ukrainian version
 - **[Interactive web version](https://garevna.github.io/cv-resume/index.html)**
-- **[Academic publications](https://garevna.github.io/cv-resume/publications/)** — 72 works in economics and management
+- **[Academic publications](https://garevna.github.io/cv-resume/publications/)** — 67 works in economics and management
 
 ## 🎨 Developer Philosophy
 
