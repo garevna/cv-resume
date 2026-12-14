@@ -316,7 +316,7 @@ DeepL API
 
 ### **Full-Stack Developer** — independent product
 
-**Bible** — reading app and ministry coordination platform | 2023–Present
+**Church Portal** — duty rotas, services, prayer marathons, publishing | 2023–Present
 
 *Independent, remote* · [kcc-bible.pp.ua](https://kcc-bible.pp.ua/) · [source](https://github.com/garevna/bible)
 

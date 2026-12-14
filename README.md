@@ -61,7 +61,7 @@ Websites are built here the way ships are: from ready-made blocks, on the page i
 
 → **[pagewright.pp.ua](https://pagewright.pp.ua/)** · **[the Pageyard, live](https://dock.pagewright.pp.ua/)** · **[a ship it built](https://demo.pagewright.pp.ua/)** · [at full length](./PROJECTS.md#pagewright) · [source](https://github.com/garevna/sve-studio)
 
-**Bible** — the platform a church runs its ministries on *(my own project)*
+**Church Portal** — the platform a church runs its ministries on *(my own project)*
 
 Started in 2023 as a Bible reader. Now about 51,000 lines across 288 files: duty rotas with substitutes, church services, prayer marathons, posts approved by a pastor before they are published, and two Telegram bots. Vue 3 and TypeScript in front, a Cloudflare Worker with D1 behind twenty SQL migrations at the back, Playwright and Vitest around both.
 

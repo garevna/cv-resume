@@ -222,9 +222,9 @@ workspaces, Node 24
 
 ---
 
-### **Full-Stack Developer** — Bible
+### **Full-Stack Developer** — Church Portal
 
-**Reading app and ministry coordination platform** | 2023–Present ·
+**Duty rotas, services, prayer marathons, publishing** | 2023–Present ·
 [kcc-bible.pp.ua](https://kcc-bible.pp.ua/) · [source](https://github.com/garevna/bible)
 
 Started alone in 2023 as a Bible reader and grown into the tool a church runs its
